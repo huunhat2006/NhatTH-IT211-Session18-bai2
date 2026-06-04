@@ -1,0 +1,7 @@
+package com.restaurant.session18bai2.repository;
+
+import com.restaurant.session18bai2.entity.Product;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ProductRepository extends JpaRepository<Product, Long> {
+}
